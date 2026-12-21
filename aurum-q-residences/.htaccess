@@ -1,0 +1,3 @@
+RewriteEngine On
+
+RewriteRule ^aurum-q-parc-residences/?$ /index.html [END]

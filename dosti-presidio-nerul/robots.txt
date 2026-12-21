@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://dostipresidio.co.in/sitemap.xml
