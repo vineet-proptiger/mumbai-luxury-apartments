@@ -15,7 +15,7 @@ window.THEME_COLORS = {
 // 2. Backend API & Google Sheet Settings
 // ===============================================================
 window.PROJECT_ID = "1593591";
-window.PROJECT_NAME = "Aurum Q Parc Residences";
+window.PROJECT_NAME = "Aurum Q Islands";
 window.DEVELOPER_NAME = "Aurum Ventures";
 window.CITY_ID = "2";
 window.CITY_DISPLAY = "Mumbai";
