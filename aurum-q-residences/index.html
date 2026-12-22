@@ -11,7 +11,7 @@
     />
     <meta
       name="keywords"
-      content="Aurum Q Islands, Aurum Ventures Ghansoli, 2 BHK Apartments Ghansoli, 3.5 BHK Apartments Navi Mumbai, 4.5 BHK Apartments Thane Belapur Road, Aurum Q Park Navi Mumbai"
+      content="Aurum Q Islands, Aurum Q Living, Aurum Ventures Ghansoli, 2 BHK Apartments Ghansoli, 3.5 BHK Apartments Navi Mumbai, 4.5 BHK Apartments Thane Belapur Road, Aurum Q Park Navi Mumbai"
     />
     <link rel="canonical" href="https://mumbailuxuryapartments.co.in/aurum-q-residences/" />
     <meta property="og:type" content="website" />
@@ -170,15 +170,26 @@ nav.fixed{background:rgba(255,255,255,0.96)!important;backdrop-filter:blur(12px)
 .header_style2.scrolled-up-expanded{top:4px;background:transparent!important;box-shadow:none!important}
 .mob_nav_trigger{display:none}
 @media (max-width:991px){.header_style2,.header_style2.sticky,.header_style2.scrolled-up-expanded{top:0!important;padding:10px 0!important;background:#fff!important;box-shadow:0 4px 15px rgba(0,0,0,0.1)!important;transition:none!important}.header_style2 .container-fluid{justify-content:flex-start!important;padding:0 16px!important;margin:0!important;width:100%!important}.header_style2 .header_navigation2 li.nav-item,.header_style2.sticky .header_navigation2 li.nav-item,.header_style2.scrolled-up-expanded .header_navigation2 li.nav-item{display:none!important;flex:0 0 0%!important;max-width:0px!important;opacity:0!important;visibility:hidden!important;pointer-events:none!important}.header_style2 .header_navigation2,.header_style2.sticky .header_navigation2,.header_style2.scrolled-up-expanded .header_navigation2{width:100%!important;height:auto!important;background:transparent!important;box-shadow:none!important;border:none!important;border-radius:0!important;justify-content:flex-start!important;align-items:center!important;margin:0!important;padding:0!important;transition:none!important}.header_style2 .header_navigation2 li.navbar-logo,.header_style2.sticky .header_navigation2 li.navbar-logo,.header_style2.scrolled-up-expanded .header_navigation2 li.navbar-logo{display:flex!important;justify-content:flex-start!important;align-items:center!important;opacity:1!important;visibility:visible!important;padding:0!important;background:transparent!important;box-shadow:none!important;margin:0!important;border-radius:0!important;min-width:unset!important;transition:none!important;transform:none!important}.nav-logo,.header_style2.sticky .nav-logo,.header_style2.scrolled-up-expanded .nav-logo{height:56px!important;min-height:56px!important;max-width:270px!important;width:auto!important;display:block!important;opacity:1!important;visibility:visible!important;margin-left:0!important;transition:none!important;transform:none!important}@media (max-width:640px){.nav-logo,.header_style2.sticky .nav-logo,.header_style2.scrolled-up-expanded .nav-logo{height:50px!important;min-height:50px!important;max-width:245px!important}}@media (max-width:380px){.nav-logo,.header_style2.sticky .nav-logo,.header_style2.scrolled-up-expanded .nav-logo{height:45px!important;min-height:45px!important;max-width:215px!important}}.mob_nav_trigger{position:absolute;right:20px;top:50%;transform:translateY(-50%);color:#111;width:44px;height:44px;display:flex;align-items:center;justify-content:center;cursor:pointer;z-index:60;transition:all 0.3s ease;background:transparent;border-radius:0}.header_style2.sticky .mob_nav_trigger,.header_style2.scrolled-up-expanded .mob_nav_trigger{background:#AF751C;color:#ffffff}}
-.popup_menu{position:fixed;top:0;left:0;width:100%;height:100%;z-index:9999;visibility:hidden;opacity:0;transition:all 0.4s ease}
-.popup_menu.open{visibility:visible;opacity:1}
-.popup_menu .overlay{position:absolute;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.8);backdrop-filter:blur(5px)}
-.popup_menu .menu_container{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);text-align:center;width:100%}
-.popup_menu .close_btn{position:absolute;top:30px;right:40px;color:#fff;font-size:16px;font-family:var(--secondary_font);text-transform:uppercase;cursor:pointer;letter-spacing:2px;display:flex;align-items:center;gap:8px}
-.popup_menu ul{list-style:none;padding:0;margin:0}
-.popup_menu ul li{text-align:center;display:flex;flex-direction:column;gap:20px}
-.popup_menu ul li a{font-family:var(--font-jost),Montserrat,sans-serif;font-size:24px;font-weight:700;color:#fff;text-transform:uppercase;text-decoration:none;letter-spacing:2px;transition:color 0.3s}
-.popup_menu ul li a:hover{color:#AF751C}
+.popup_menu{position:fixed;inset:0;width:100%;height:100%;z-index:9999;visibility:hidden;opacity:0;pointer-events:none;transition:opacity 0.3s ease,visibility 0.3s ease}
+.popup_menu.open{visibility:visible;opacity:1;pointer-events:auto}
+.popup_menu .overlay{position:absolute;inset:0;width:100%;height:100%;background:rgba(15,23,42,0.55);backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px)}
+.popup_menu .menu_container{position:absolute;top:0;right:0;height:100%;width:82%;max-width:320px;background:#ffffff;box-shadow:-12px 0 40px rgba(0,0,0,0.22);display:flex;flex-direction:column;transform:translateX(100%);transition:transform 0.35s cubic-bezier(0.22,1,0.36,1);overflow-y:auto}
+.popup_menu.open .menu_container{transform:translateX(0)}
+.popup_menu .drawer_accent{height:3px;width:100%;flex-shrink:0;background:linear-gradient(90deg,#AF751C 0%,#C48F3A 100%)}
+.popup_menu .drawer_header{display:flex;align-items:center;justify-content:space-between;padding:16px 20px;border-bottom:1px solid #eef0f2;flex-shrink:0}
+.popup_menu .drawer_logo{height:44px;width:auto;max-width:190px;object-fit:contain;display:block}
+.popup_menu .close_btn{width:34px;height:34px;border-radius:50%;background:#FAF8F6;color:#AF751C;border:1px solid rgba(175,117,28,0.22);cursor:pointer;display:flex;align-items:center;justify-content:center;transition:all 0.25s ease;flex-shrink:0}
+.popup_menu .close_btn:hover{background:#AF751C;color:#ffffff}
+.popup_menu ul{list-style:none;padding:14px 16px 24px;margin:0;display:flex;flex-direction:column;flex:1}
+.popup_menu ul li{border-bottom:1px solid #f1f3f5}
+.popup_menu ul li:nth-last-child(2){border-bottom:none}
+.popup_menu ul li a.popup-link{display:flex;align-items:center;justify-content:space-between;padding:13px 12px;border-radius:10px;font-family:var(--font-jost),Montserrat,sans-serif;font-size:15px;font-weight:600;color:#1E2022;text-transform:uppercase;text-decoration:none;letter-spacing:0.8px;transition:all 0.22s ease}
+.popup_menu ul li a.popup-link::after{content:'›';font-size:20px;line-height:1;color:#AF751C;font-weight:600;transition:transform 0.22s ease}
+.popup_menu ul li a.popup-link:hover,.popup_menu ul li a.popup-link:active{background:#FAF8F6;color:#AF751C;padding-left:16px}
+.popup_menu ul li a.popup-link:hover::after{transform:translateX(3px)}
+.popup_menu ul li.drawer_call_item{margin-top:auto;padding-top:18px;border-bottom:none}
+.popup_menu ul li.drawer_call_item a{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;padding:13px 18px;border-radius:50px;background:linear-gradient(135deg,#AF751C 0%,#C48F3A 100%);color:#ffffff;font-family:var(--font-jost),Montserrat,sans-serif;font-size:16px;font-weight:700;letter-spacing:0.6px;text-decoration:none;box-shadow:0 6px 18px rgba(175,117,28,0.28);transition:all 0.25s ease}
+.popup_menu ul li.drawer_call_item a:hover{background:#8D5D14;transform:translateY(-1px)}
 .hero-container{position:relative;margin-top:0;height:auto;overflow:hidden;display:block}
 .hero-overlay{position:absolute;inset:0;z-index:2;pointer-events:none;background:linear-gradient(to right,rgba(51,50,48,0.78) 0%,rgba(51,50,48,0.52) 35%,rgba(51,50,48,0.28) 65%,rgba(51,50,48,0.08) 85%,transparent 100%)}
 .hero-content{position:absolute;bottom:0;left:0;z-index:10;width:100%;max-width:100%;box-sizing:border-box;padding:24px 52px 28px 44px;background:transparent}
@@ -262,13 +273,17 @@ nav.fixed{background:rgba(255,255,255,0.96)!important;backdrop-filter:blur(12px)
       </div>
     </div>
 
-    <!-- Fullscreen Popup Menu (for mobile or sticky state) -->
+    <!-- Slide-In Mobile Drawer Menu -->
     <div class="popup_menu" id="popupMenu">
       <div class="overlay" id="popupOverlay"></div>
-      <div class="close_btn" id="popupClose">
-        <span>Close</span> <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
-      </div>
       <div class="menu_container">
+        <div class="drawer_accent"></div>
+        <div class="drawer_header">
+          <img src="" data-config-src="logo" data-config-alt="logo" alt="" class="drawer_logo" />
+          <div class="close_btn" id="popupClose" aria-label="Close menu">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+          </div>
+        </div>
         <ul>
           <li><a href="#overview" class="popup-link">Overview</a></li>
           <li><a href="#highlights" class="popup-link">Highlights</a></li>
@@ -277,9 +292,9 @@ nav.fixed{background:rgba(255,255,255,0.96)!important;backdrop-filter:blur(12px)
           <li><a href="#pricing" class="popup-link">Pricing</a></li>
           <li><a href="#masterplan" class="popup-link">Floor Plan</a></li>
           <li><a href="#location" class="popup-link">Location</a></li>
-          <li style="margin-top: 40px;">
-            <a href="" style="color: #AF751C; font-size: 20px;">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display: inline; margin-right: 8px;"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+          <li class="drawer_call_item">
+            <a href="">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
             </a>
           </li>
         </ul>
@@ -321,34 +336,6 @@ nav.fixed{background:rgba(255,255,255,0.96)!important;backdrop-filter:blur(12px)
             />
           </div>
         </div>
-
-        <!-- Slide 1 -->
-        <div class="slide-layer" id="heroSlide1" style="grid-area: 1 / 1 / 2 / 2;">
-          <div class="desktop-img-wrapper w-full h-full">
-            <img
-              src=""
-              data-config-src="banner2"
-              data-config-alt="banner2"
-              alt=""
-              fetchpriority="low"
-              loading="eager"
-              decoding="async"
-              class="hero-image desktop-hero-image"
-            />
-          </div>
-          <div class="mobile-img-wrapper w-full h-full">
-            <img
-              src=""
-              data-config-src="smDevice2"
-              data-config-alt="smDevice2"
-              alt=""
-              fetchpriority="low"
-              loading="eager"
-              decoding="async"
-              class="hero-image mobile-hero-image"
-            />
-          </div>
-        </div>
       </div>
 
       <!-- Dark overlay for text legibility -->
@@ -359,7 +346,7 @@ nav.fixed{background:rgba(255,255,255,0.96)!important;backdrop-filter:blur(12px)
 
         <!-- Mobile Luxury Pre-Launch Pill -->
         <div class="hero-mobile-pill">
-          <span>✨</span> <span data-config="PROJECT_LOCATION"></span>
+          <span>✨</span> <span>Q Living at Ghansoli, Navi-Mumbai</span>
         </div>
 
         <!-- Main Heading -->
@@ -374,9 +361,14 @@ nav.fixed{background:rgba(255,255,255,0.96)!important;backdrop-filter:blur(12px)
             style="font-size: 0.9em; font-weight: 600; text-transform: none; display: inline-flex; align-items: center; flex-wrap: wrap; gap: 8px;"
           >
             <span class="hero-location-text" style="display: inline-flex; align-items: center; gap: 6px;">
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#AF751C" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0;">
-                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
-                <circle cx="12" cy="10" r="3" />
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#AF751C" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0;">
+                <path d="M6 22V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v18Z" />
+                <path d="M6 12H4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h2" />
+                <path d="M18 9h2a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-2" />
+                <path d="M10 6h4" />
+                <path d="M10 10h4" />
+                <path d="M10 14h4" />
+                <path d="M10 18h4" />
               </svg>
               <span>Premium 2, 3.5 &amp; 4.5 BHK Apartments</span>
             </span>
@@ -400,7 +392,7 @@ nav.fixed{background:rgba(255,255,255,0.96)!important;backdrop-filter:blur(12px)
               <polyline points="20 6 9 17 4 12"></polyline>
             </svg>
             <span class="hero-bullet-text" style="font-family: var(--font-sans), Open Sans, sans-serif; font-size: clamp(13px, 1.5vw, 17px); font-weight: 500; letter-spacing: 0.02em;">
-              30 Acre Township in Navi Mumbai.
+              30-Acre Township on Thane-Bellapur Road
             </span>
           </div>
           <div class="hero-bullet-item hero-bullet-badge" style="display: inline-flex; align-items: center; gap: 10px;">
@@ -408,7 +400,7 @@ nav.fixed{background:rgba(255,255,255,0.96)!important;backdrop-filter:blur(12px)
               <polyline points="20 6 9 17 4 12"></polyline>
             </svg>
             <span class="hero-bullet-text" style="font-family: var(--font-sans), Open Sans, sans-serif; font-size: clamp(13px, 1.5vw, 17px); font-weight: 500; letter-spacing: 0.02em;">
-              R8 &amp; R9 Towers with G+44 Storeys.
+              Excellent Connectivity to Airoli, Thane &amp; Mumbai
             </span>
           </div>
           <div class="hero-bullet-item hero-bullet-badge" style="display: inline-flex; align-items: center; gap: 10px;">
@@ -416,7 +408,7 @@ nav.fixed{background:rgba(255,255,255,0.96)!important;backdrop-filter:blur(12px)
               <polyline points="20 6 9 17 4 12"></polyline>
             </svg>
             <span class="hero-bullet-text" style="font-family: var(--font-sans), Open Sans, sans-serif; font-size: clamp(13px, 1.5vw, 17px); font-weight: 500; letter-spacing: 0.02em;">
-              715 to 1,538 Sq. Ft. Spacious Apartments.
+              Close Proximity to MIDC/Reliance Corporate Park
             </span>
           </div>
           <div class="hero-bullet-item hero-bullet-badge" style="display: inline-flex; align-items: center; gap: 10px;">
@@ -424,7 +416,23 @@ nav.fixed{background:rgba(255,255,255,0.96)!important;backdrop-filter:blur(12px)
               <polyline points="20 6 9 17 4 12"></polyline>
             </svg>
             <span class="hero-bullet-text" style="font-family: var(--font-sans), Open Sans, sans-serif; font-size: clamp(13px, 1.5vw, 17px); font-weight: 500; letter-spacing: 0.02em;">
-              Prime Ghansoli Location with Excellent Connectivity.
+              30 Minutes Drive to Navi Mumbai International Airport
+            </span>
+          </div>
+          <div class="hero-bullet-item hero-bullet-badge" style="display: inline-flex; align-items: center; gap: 10px;">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--color-brand, #AF751C)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0; background-color: #fff; border-radius: 50%; padding: 2px;">
+              <polyline points="20 6 9 17 4 12"></polyline>
+            </svg>
+            <span class="hero-bullet-text" style="font-family: var(--font-sans), Open Sans, sans-serif; font-size: clamp(13px, 1.5vw, 17px); font-weight: 500; letter-spacing: 0.02em;">
+              Short drives to Trans-Harbour Railway Line
+            </span>
+          </div>
+          <div class="hero-bullet-item hero-bullet-badge" style="display: inline-flex; align-items: center; gap: 10px;">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--color-brand, #AF751C)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0; background-color: #fff; border-radius: 50%; padding: 2px;">
+              <polyline points="20 6 9 17 4 12"></polyline>
+            </svg>
+            <span class="hero-bullet-text" style="font-family: var(--font-sans), Open Sans, sans-serif; font-size: clamp(13px, 1.5vw, 17px); font-weight: 500; letter-spacing: 0.02em;">
+              Possession in December 2030
             </span>
           </div>
         </div>
@@ -464,12 +472,11 @@ nav.fixed{background:rgba(255,255,255,0.96)!important;backdrop-filter:blur(12px)
             style="border-radius: 50px !important; font-size: 12px; padding: 11px 22px; text-transform: uppercase;"
           >
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
-              <line x1="16" y1="2" x2="16" y2="6"></line>
-              <line x1="8" y1="2" x2="8" y2="6"></line>
-              <line x1="3" y1="10" x2="21" y2="10"></line>
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+              <polyline points="7 10 12 15 17 10"></polyline>
+              <line x1="12" y1="15" x2="12" y2="3"></line>
             </svg>
-            <span class="hero-btn-two-text">Schedule Site Visit</span>
+            <span class="hero-btn-two-text">Download Brochure</span>
           </button>
         </div>
 
@@ -485,7 +492,7 @@ nav.fixed{background:rgba(255,255,255,0.96)!important;backdrop-filter:blur(12px)
         
         <!-- Section Header - Spanning across top -->
         <div class="mb-6 sm:mb-8" data-aos="fade-up" data-aos-duration="1000">
-          <h2 class="overview-title text-[18px] sm:text-[24px] md:text-[28px] font-semibold leading-tight capitalize tracking-wider text-gray-900" style="font-family: var(--font-jost), Montserrat, sans-serif; margin-bottom: 6px;">Welcome To <span data-config="PROJECT_SHORT_NAME"></span></h2>
+          <h2 class="overview-title text-[18px] sm:text-[24px] md:text-[28px] font-semibold leading-tight capitalize tracking-wider text-gray-900" style="font-family: var(--font-jost), Montserrat, sans-serif; margin-bottom: 6px;">Welcome To <span>Aurum Q Living</span></h2>
           <!-- Decorative Line -->
           <div class="flex items-center justify-start mt-1 mb-3">
             <div class="w-16 h-[1px] bg-[#AF751C]"></div>
@@ -498,14 +505,14 @@ nav.fixed{background:rgba(255,255,255,0.96)!important;backdrop-filter:blur(12px)
         <div class="flex flex-col lg:flex-row items-stretch gap-6 lg:gap-8">
           
           <!-- Left Side: Dark Blue Box (Paragraph + Info Boxes) -->
-          <div class="w-full lg:w-7/12 flex flex-col" data-aos="fade-up" data-aos-duration="1000">
+          <div class="w-full lg:w-[63%] flex flex-col" data-aos="fade-up" data-aos-duration="1000">
             <div 
-              class="relative p-6 sm:p-7 rounded-2xl shadow-[0_12px_36px_rgba(175, 117, 28,0.12)] overflow-hidden flex-1 flex flex-col justify-between" 
+              class="relative p-6 sm:p-7 lg:p-8 rounded-2xl shadow-[0_12px_36px_rgba(175, 117, 28,0.12)] overflow-hidden flex-1 flex flex-col justify-between" 
               style="background: linear-gradient(160deg, #ffffff 0%, #FAF8F6 100%); border: 1.5px solid #AF751C;"
             >
               <div>
-                <p class="overview-desc" style="font-size: 16px; font-family: 'Poppins', sans-serif; color: #4A4846; text-align: left; line-height: 1.68; margin: 0;">
-                  <span style="font-weight: 700; color: #AF751C;">Aurum Q Islands</span> is a residential development by Aurum Ventures in a prime location in Ghansoli, Navi Mumbai, offering luxurious 2 BHK, 3.5 BHK and 4.5 BHK apartments with ravishing amenities and mindful facilities. Wake up every day to breathtaking Navi Mumbai and green surrounding views. An expansive 11,000 sq.mtr podium with lavish amenities and 40+ resort-style amenities can be easily accessed by residents, including a squash court, creche, children's play area, jogging track, gaming zones, a pet park and more. Spread across 1.5 acres with G+39 storeys, possession is expected in December 2027. Spot booking discounts and early booking savings are available. Featuring Tower R8 &amp; R9 rising G+44 Storey with 40+ Amenities,<span id="overviewCollapsedDots" class="inline">... </span><span id="overviewExpandedText" class="hidden"> <span data-config="PROJECT_NAME"></span> offers thoughtfully planned 2, 3.5 &amp; 4.5 bhk apartments with carpet areas ranging from 715 Sq.Ft. to 1,492 - 1,538 Sq.Ft.</span>
+                <p class="overview-desc text-[16px] leading-[1.68] lg:text-[16.5px] lg:leading-[1.82]" style="font-family: 'Poppins', sans-serif; color: #4A4846; text-align: left; margin: 0;">
+                  <span style="font-weight: 700; color: #AF751C;">Aurum Q Islands</span> is a residential development by Aurum Ventures in a prime location in Ghansoli, Navi Mumbai, offering luxurious 2 BHK, 3.5 BHK and 4.5 BHK apartments with ravishing amenities and mindful facilities. Wake up every day to breathtaking Navi Mumbai and green surrounding views. An expansive 11,000 sq.mtr podium with lavish amenities and 40+ resort-style amenities can be easily accessed by residents, including a squash court, creche, children's play area, jogging track, gaming zones, a pet park and more. Spread across 1.5 acres with G+39 storeys, possession is expected in December 2027. Spot booking discounts and early booking savings are available. Featuring Tower R8 &amp; R9 rising G+44 Storey with 40+ Amenities, this landmark address sits within a 30-acre integrated township along Thane–Belapur Road, offering seamless access to Ghansoli Station, Airoli Bridge, and Reliance Corporate Park<span id="overviewCollapsedDots" class="inline">... </span><span id="overviewExpandedText" class="hidden">. Aurum Q Living is also well connected to Millennium Business Park and the Navi Mumbai International Airport, making daily commutes effortless. Residents are welcomed by a grand entrance lobby and atrium, landscaped podium gardens, and a clubhouse pavilion designed for relaxed community living. Thoughtfully planned 2 BHK (715 Sq.Ft.), 3.5 BHK (1,270 Sq.Ft.), and 4.5 BHK (1,492 – 1,538 Sq.Ft.) residences start from ₹ 2 Cr* onwards, registered under MahaRERA No. P51700023911.</span>
                   <button 
                     onclick="toggleOverviewReadMore()"
                     type="button"
@@ -556,14 +563,14 @@ nav.fixed{background:rgba(255,255,255,0.96)!important;backdrop-filter:blur(12px)
           </div>
 
           <!-- Right Side: Elevation Image -->
-          <div class="w-full lg:w-5/12 flex flex-col" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="100">
-            <div class="image_caption_wrap relative overflow-hidden rounded-2xl shadow-lg border border-[#AF751C]/20 bg-white w-full aspect-[4/5] lg:aspect-auto lg:flex-1 lg:min-h-[460px]">
+          <div class="hidden lg:flex w-full lg:w-[37%] flex-col" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="100">
+            <div class="image_caption_wrap relative overflow-hidden rounded-2xl shadow-lg border border-[#AF751C]/20 bg-white w-full aspect-[4/5]">
               <img
                 src=""
                 data-config-src="overview"
                 data-config-alt="overview"
                 alt=""
-                class="overview-img w-full h-full lg:absolute lg:inset-0 object-cover object-center rounded-2xl transition-transform duration-700 hover:scale-105"
+                class="overview-img w-full h-full block object-cover object-center rounded-2xl transition-transform duration-700 hover:scale-105"
               />
             </div>
           </div>
@@ -1814,7 +1821,7 @@ nav.fixed{background:rgba(255,255,255,0.96)!important;backdrop-filter:blur(12px)
           </div>
           <p class="footer-desc" style="font-size: 15px; color: #fff; font-family: var(--font-poppins), sans-serif; line-height: 1.8; margin-bottom: 24px; text-align: center;"
             data-aos="fade-in" data-aos-delay="100">
-            <span data-config="PROJECT_NAME"></span> by <span data-config="DEVELOPER_NAME"></span> offers premium 2, 3.5 &amp; 4.5 bhk apartments across a 30-acre township development with 40+ Amenities at <span data-config="PROJECT_LOCATION"></span>.
+            <span data-config="PROJECT_NAME"></span> by <span data-config="DEVELOPER_NAME"></span> offers premium 2, 3.5 &amp; 4.5 bhk apartments across a 30-acre township development with 40+ Amenities at <span data-config="PROJECT_LOCATION"></span> — bringing elevated Aurum Q Living to Ghansoli.
           </p>
           
           <!-- RERA Block -->
@@ -2142,21 +2149,23 @@ nav.fixed{background:rgba(255,255,255,0.96)!important;backdrop-filter:blur(12px)
         link.addEventListener("click", () => popupMenu?.classList.remove("open"));
       });
 
-      // 2. Hero Slider 2-Slide Crossfade (Every 4s)
-      let heroSlideIndex = 0;
+      // 2. Hero Slider 2-Slide Crossfade (disabled — single banner only)
       const slide0 = document.getElementById("heroSlide0");
       const slide1 = document.getElementById("heroSlide1");
 
-      setInterval(() => {
-        heroSlideIndex = 1 - heroSlideIndex;
-        if (heroSlideIndex === 0) {
-          slide0?.classList.add("active");
-          slide1?.classList.remove("active");
-        } else {
-          slide1?.classList.add("active");
-          slide0?.classList.remove("active");
-        }
-      }, 4000);
+      if (slide0 && slide1) {
+        let heroSlideIndex = 0;
+        setInterval(() => {
+          heroSlideIndex = 1 - heroSlideIndex;
+          if (heroSlideIndex === 0) {
+            slide0.classList.add("active");
+            slide1.classList.remove("active");
+          } else {
+            slide1.classList.add("active");
+            slide0.classList.remove("active");
+          }
+        }, 4000);
+      }
 
       // 3. Overview Read More / Read Less Toggle
       function toggleOverviewReadMore() {
