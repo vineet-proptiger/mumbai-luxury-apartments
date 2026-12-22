@@ -63,7 +63,7 @@ window.BASE_URL = window.DOMAIN_NAME.replace(/\/+$/, "");
 // ===============================================================
 // 4. Project Images (1 place se sabhi images manage karein)
 // ===============================================================
-window.LOGO_IMAGE = "images/logo/logo.webp";
+window.LOGO_IMAGE = "images/logo/logo.svg";
 
 window.IMAGES = {
   logo: window.LOGO_IMAGE,
