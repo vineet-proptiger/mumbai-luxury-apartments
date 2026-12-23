@@ -17,7 +17,6 @@ window.THEME_COLORS = {
 // 2. Backend API & Google Sheet Settings & Project Variables
 // ===============================================================
 window.PROJECT_ID = "3528557";
-window.PROJECT_SLUG = "mumbai";
 window.PROJECT_NAME = "Godrej Vikhroli New Launch";
 window.PROJECT_SHORT_NAME = "Godrej Vikhroli New Launch";
 window.DEVELOPER_NAME = "Godrej Properties";
