@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://noidaluxuryresidences.co.in/godrej-vikhroli/sitemap.xml
